@@ -716,4 +716,10 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
+<url>
+    <loc>https://md2rich.com/blog/threads-communities-markdown-writing-2026-en</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
