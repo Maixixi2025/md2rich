@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-10703RWNHK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-10703RWNHK');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The No-App Writing Workflow: Plain Text to Published</title>
+  <meta name="description" content="Skip the notes app: one folder of Markdown files plus md2rich is a complete workflow for LinkedIn, X Articles, and Medium — no sync, no subscription.">
+  <meta name="keywords" content="plain text workflow, Markdown writing workflow, md2rich, Markdown to LinkedIn, Markdown to X Articles, no-app writing">
+  <link rel="canonical" href="https://md2rich.com/blog/no-app-plain-text-writing-workflow-2026-en">
+  <link rel="alternate" hreflang="en" href="https://md2rich.com/blog/no-app-plain-text-writing-workflow-2026-en">
+  <link rel="alternate" hreflang="x-default" href="https://md2rich.com/blog/no-app-plain-text-writing-workflow-2026-en">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The No-App Writing Workflow: Plain Text to Published">
+  <meta property="og:description" content="One folder of Markdown files plus md2rich is a complete writing workflow — no notes app, no sync, no subscription.">
+  <meta property="og:url" content="https://md2rich.com/blog/no-app-plain-text-writing-workflow-2026-en">
+  <meta property="og:site_name" content="md2rich Blog">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "The No-App Writing Workflow: Plain Text to Published",
+        "description": "Skip the notes app: one folder of Markdown files plus md2rich is a complete workflow for LinkedIn, X Articles, and Medium — no sync, no subscription.",
+        "author": {"@type": "Person", "name": "Jason Mai", "url": "https://about.me/jasonxmai"},
+        "publisher": {
+          "@type": "Organization",
+          "name": "md2rich",
+          "url": "https://md2rich.com"
+        },
+        "datePublished": "2026-12-09",
+        "dateModified": "2026-12-09",
+        "inLanguage": "en-US",
+        "url": "https://md2rich.com/blog/no-app-plain-text-writing-workflow-2026-en"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://md2rich.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://md2rich.com/blog/"},
+          {"@type": "ListItem", "position": 3, "name": "The No-App Writing Workflow", "item": "https://md2rich.com/blog/no-app-plain-text-writing-workflow-2026-en"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I run a writing workflow with no notes app at all?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. A folder of Markdown files, any plain-text editor, and a converter like md2rich is a complete workflow: capture ideas in one inbox file, draft in dated files, revise in place, and convert to rich text when you publish. There is no account, no sync service, and nothing to export if you ever leave."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does LinkedIn support Markdown?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. LinkedIn's composer treats Markdown as literal characters: **bold** stays as asterisks and ## stays as hashes, and posts are capped at 3,000 characters. Convert the Markdown to rich text first — md2rich does it entirely in your browser — and paste the formatted result."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need X Premium+ to publish X Articles?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Since January 7, 2026, any X Premium tier can publish Articles; Premium+ is no longer required, and the Basic tier still cannot. Articles hold roughly 100,000 characters with real headings, lists, and media, and you write them on desktop at x.com."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does md2rich upload my drafts when converting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. md2rich runs entirely in your browser. Your Markdown never leaves your device: no upload, no account, no server copy. That fits a plain-text workflow, because the whole point of the workflow is that your words live in files you control."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I want version history for my drafts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Put the folder in git. Plain text diffs cleanly, so git log shows exactly what changed in each draft and git diff shows the edit line by line. It is optional — the workflow works fine without it — but it is the one upgrade that costs nothing and never locks you in."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <main class="max-w-3xl mx-auto px-4 py-10">
+    <article class="bg-white border border-gray-200 rounded-lg p-6 sm:p-8 prose">
+      <p class="text-sm text-gray-500">December 9, 2026 · 7 min read</p>
+      <h1>The No-App Writing Workflow: Plain Text to Published</h1>
+
+      <h2>1. The app is not the workflow</h2>
+      <p>Every notes app promises the same thing: capture fast, organize effortlessly, publish anywhere. Then the pricing changes, the sync breaks, the export format turns out to be proprietary, or the company pivots to AI features you never asked for. Your words end up hostage to a product roadmap you do not control.</p>
+      <p>There is a duller alternative, and it has outlived every notes app so far: a folder of plain-text Markdown files. A <code>.md</code> file opens in any editor on any machine, in ten years as well as today. It is searchable with tools that have existed for decades, it diffs cleanly in version control, and it needs no account, no subscription, and no internet connection. The workflow in this guide has exactly three parts: a folder, a text editor, and md2rich for the last step — turning Markdown into rich text at publish time.</p>
+      <p>No app to install. No database to migrate. No lock-in to escape later.</p>
+
+      <h2>2. The setup: one folder, three subfolders</h2>
+      <p>Create a folder called <code>writing</code> and three subfolders inside it:</p>
+      <pre><code>writing/
+  inbox.md            # raw ideas, one line each
+  drafts/             # one file per post in progress
+  published/          # finished posts, moved here on publish day</code></pre>
+      <p>That is the entire system. The inbox is a single running file: when an idea arrives, append one line to <code>inbox.md</code> and close the file. No tagging, no folders per topic, no weekly reorganization ritual. Drafts get dated filenames so they sort themselves — <code>2026-12-09-linkedin-post.md</code>, <code>2026-12-10-x-article.md</code> — and when a draft ships, move the file to <code>published/</code>. The folder itself is the archive, the queue, and the backup plan.</p>
+      <p>Use any text editor you already have. VS Code, Sublime Text, Notepad, TextEdit, nano — the editor is interchangeable because the files are plain text. VS Code adds a built-in Markdown preview if you want one, but the workflow does not depend on it.</p>
+
+      <svg viewBox="0 0 640 210" role="img" aria-label="Plain-text workflow diagram: a writing folder feeds Markdown into md2rich, which outputs rich text for LinkedIn, X, and Medium" style="width:100%;height:auto;margin:1.5rem 0;">
+        <rect x="10" y="70" width="170" height="70" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+        <text x="95" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#312e81">writing/ folder</text>
+        <text x="95" y="122" text-anchor="middle" font-size="13" fill="#4b5563">.md files only</text>
+        <line x1="180" y1="105" x2="225" y2="105" stroke="#4f46e5" stroke-width="2"/>
+        <polygon points="225,105 213,99 213,111" fill="#4f46e5"/>
+        <rect x="225" y="70" width="170" height="70" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+        <text x="310" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#312e81">md2rich</text>
+        <text x="310" y="122" text-anchor="middle" font-size="13" fill="#4b5563">100% in your browser</text>
+        <line x1="395" y1="105" x2="440" y2="105" stroke="#4f46e5" stroke-width="2"/>
+        <polygon points="440,105 428,99 428,111" fill="#4f46e5"/>
+        <rect x="440" y="70" width="190" height="70" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+        <text x="535" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#064e3b">LinkedIn · X · Medium</text>
+        <text x="535" y="122" text-anchor="middle" font-size="13" fill="#4b5563">rich text, pasted</text>
+        <text x="320" y="185" text-anchor="middle" font-size="13" fill="#6b7280">Nothing uploads. Your drafts never leave your device until you publish them.</text>
+      </svg>
+
+      <h2>3. The daily habit: capture in seconds, review once a week</h2>
+      <p>The workflow runs on two habits, not on software. The first is capture: when an idea arrives — in a meeting, on a walk, in the shower — append one line to <code>inbox.md</code>. A line is enough. "LinkedIn post: why our deploy broke on Friday" is a complete capture; the draft comes later.</p>
+      <p>The second habit is a weekly review, fifteen minutes, same time each week. Open <code>inbox.md</code>, pick the one line that still excites you, and promote it to a draft file in <code>drafts/</code>. Delete the lines that went stale. That is the whole editorial meeting: one file, one decision, once a week. Everything else — the other apps' dashboards, streaks, and templates — was overhead you were paying to avoid exactly this.</p>
+      <p>Because the files are plain text, the review needs no special tool. Search the folder with your operating system's file search, or with <code>grep</code> if you like the terminal. A year of writing is a folder you can read with any tool ever made.</p>
+
+      <h2>4. The publish step: Markdown in, rich text out</h2>
+      <p>Drafts stay in Markdown until the moment of publishing, because every destination wants something different. LinkedIn's composer does not render Markdown at all — asterisks and hashes show up as literal characters — and its posts are capped at 3,000 characters. X Articles take long-form Markdown-shaped content but need a Premium subscription to publish (any Premium tier since January 7, 2026; Premium+ is no longer required). Medium has its own editor with its own quirks. One Markdown source, converted at the last minute, serves all three.</p>
+      <p>The conversion step is where <a href="https://md2rich.com/">md2rich</a> fits. Paste the Markdown, copy the rich text, paste it into the destination. The conversion runs 100% in your browser: your draft never uploads anywhere, which is the point of the whole setup — the words live in files you control, and the only tool that touches them is one that cannot keep a copy.</p>
+      <h2>5. Example 1: a LinkedIn post, Markdown in, rich text out</h2>
+      <p>Here is a complete LinkedIn draft in Markdown. It is short on purpose — 3,000 characters is the ceiling, and a post that fits in one screen earns more reads than one that hides behind "see more":</p>
+      <pre><code>## The deploy broke on Friday. The fix took 4 minutes.
+
+**The cause was a one-line config change.**
+No code bug. No outage. Just a flag nobody reviewed.
+
+3 things we changed on Monday:
+
+1. **Config changes get a second pair of eyes.**
+2. **Deploys freeze after 4pm on Fridays.**
+3. **The rollback runbook is one page, not twelve.**
+
+*Boring process beats heroic debugging.*</code></pre>
+      <p>Converted with md2rich, that becomes a bold heading, one bold sentence, a real numbered list, and an italic sign-off — the shape a feed reader actually reads. Paste it into LinkedIn and the formatting survives, because md2rich outputs real rich text, not Unicode lookalike characters. The Markdown file stays in <code>published/</code> as the source of truth, so next quarter you can reuse the same post as a template without retyping it.</p>
+
+      <h2>6. Example 2: a longer piece, built for X Articles</h2>
+      <p>For a long-form piece — an X Article holds roughly 100,000 characters — the same workflow scales up. Write the article as one Markdown file, with headings doing the structure work:</p>
+      <pre><code>## Why we stopped buying tools to fix process problems
+
+**Every tool we bought solved the wrong problem.**
+The spreadsheet was fine. The meeting was the bug.
+
+What we do instead:
+
+- **Write the process down first.** One page, plain text.
+- **Run it by hand for two weeks.** If it survives, then automate it.
+- **Buy the tool last.** Most of the time, we never get there.
+
+*The folder is the system. The tool is just the last mile.*</code></pre>
+      <p>Three things to notice. First, the bold lead-ins give each section a headline, which is what a skimming reader needs in a long article. Second, the bullet list survives conversion as a real list, not a row of hyphens. Third, the italic closing line is a quiet byline — it tells the reader the piece came from a repeatable workflow, not a one-off paste.</p>
+      <p>If you keep a small sidecar file for your publishing queue, keep it on one line so it pastes cleanly anywhere:</p>
+      <pre><code>{ "workflow": "no-app", "inbox": "writing/inbox.md", "drafts": "writing/drafts/", "published": "writing/published/", "tool": "https://md2rich.com/" }</code></pre>
+
+      <h2>7. The one optional upgrade: git</h2>
+      <p>The workflow works with no extra tooling, but there is one upgrade worth mentioning because it costs nothing and never locks you in: put the <code>writing</code> folder in git. Plain text diffs cleanly, so <code>git log</code> shows exactly what changed in each draft, and <code>git diff</code> shows the edit line by line. A private repository is a free off-site backup with full history; a local repository is a free history with no account at all.</p>
+      <p>That is the whole point of building on plain text. Every tool in the chain — the editor, the search, the version control, the converter — is replaceable, because the files are the system and the tools are just visitors. When the next notes app shuts down or reprices, your folder will still be there, readable by whatever comes next.</p>
+
+      <h2>8. FAQ</h2>
+      <p><strong>Can I run a writing workflow with no notes app at all?</strong><br>Yes. A folder of Markdown files, any plain-text editor, and a converter like md2rich is a complete workflow: capture ideas in one inbox file, draft in dated files, revise in place, and convert to rich text when you publish. There is no account, no sync service, and nothing to export if you ever leave.</p>
+      <p><strong>Does LinkedIn support Markdown?</strong><br>No. LinkedIn's composer treats Markdown as literal characters: <code>**bold**</code> stays as asterisks and <code>##</code> stays as hashes, and posts are capped at 3,000 characters. Convert the Markdown to rich text first — md2rich does it entirely in your browser — and paste the formatted result.</p>
+      <p><strong>Do I need X Premium+ to publish X Articles?</strong><br>No. Since January 7, 2026, any X Premium tier can publish Articles; Premium+ is no longer required, and the Basic tier still cannot. Articles hold roughly 100,000 characters with real headings, lists, and media, and you write them on desktop at x.com.</p>
+      <p><strong>Does md2rich upload my drafts when converting?</strong><br>No. md2rich runs entirely in your browser. Your Markdown never leaves your device: no upload, no account, no server copy. That fits a plain-text workflow, because the whole point of the workflow is that your words live in files you control.</p>
+      <p><strong>What if I want version history for my drafts?</strong><br>Put the folder in git. Plain text diffs cleanly, so <code>git log</code> shows exactly what changed in each draft and <code>git diff</code> shows the edit line by line. It is optional — the workflow works fine without it — but it is the one upgrade that costs nothing and never locks you in.</p>
+
+      <h2>9. Conclusion</h2>
+      <p>The notes-app industry sells organization. What it mostly delivers is a new place to reorganize the same notes, plus a subscription. A folder of Markdown files is less impressive and more durable: it cannot pivot, cannot reprice, and cannot hold your words hostage, because there is nobody on the other side of a <code>.md</code> file.</p>
+      <p>Start tonight. Make the folder, write one line in the inbox, and pick one idea on Sunday. When it is ready, convert it and publish it where your readers already are. <a href="https://md2rich.com/">Try md2rich</a> — paste your Markdown, copy the rich text, and post it to LinkedIn, X, or Medium. The folder is the system; md2rich is just the last mile.</p>
+      <p class="text-sm text-gray-500">Sources: <a href="https://www.lilachbullock.com/does-linkedin-support-markdown-formatting/">Lilach Bullock, "Does LinkedIn Support Markdown?"</a> and <a href="https://www.cleantexttools.com/blog/does-linkedin-support-markdown/">CleanTextTools, "Does LinkedIn Support Markdown? The Complete 2026 Answer"</a> (LinkedIn composer behavior, 3,000-character limit); <a href="https://www.flowjam.com/blog/x-articles">Flowjam</a> and <a href="https://kalen.si/blog/x-articles">kalen.si</a> (X Articles eligibility since January 7, 2026); <a href="https://md2rich.com/blog/markdown-to-linkedin-en">md2rich, "Markdown to LinkedIn: The Honest Guide (2026)"</a> (md2rich client-side conversion).</p>
+    </article>
+  </main>
+</body>
+</html>
