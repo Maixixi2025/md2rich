@@ -728,4 +728,10 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
+<url>
+    <loc>https://md2rich.com/blog/markdown-tables-checklists-paste-guide-2026-en</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

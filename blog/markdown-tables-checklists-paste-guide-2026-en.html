@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-10703RWNHK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-10703RWNHK');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markdown Tables &amp; Checklists: What Survives the Paste</title>
+  <meta name="description" content="Markdown tables and task lists are GitHub extensions, not core Markdown. What survives pasting into LinkedIn, X Articles, and Medium — and the fixes.">
+  <meta name="keywords" content="Markdown tables, Markdown checklist, task lists, GitHub Flavored Markdown, Markdown to LinkedIn, Markdown to Medium, md2rich">
+  <link rel="canonical" href="https://md2rich.com/blog/markdown-tables-checklists-paste-guide-2026-en">
+  <link rel="alternate" hreflang="en" href="https://md2rich.com/blog/markdown-tables-checklists-paste-guide-2026-en">
+  <link rel="alternate" hreflang="x-default" href="https://md2rich.com/blog/markdown-tables-checklists-paste-guide-2026-en">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Markdown Tables &amp; Checklists: What Survives the Paste">
+  <meta property="og:description" content="Tables and task lists are GitHub extensions, not core Markdown. What survives the paste into LinkedIn, X Articles, and Medium — and the fixes.">
+  <meta property="og:url" content="https://md2rich.com/blog/markdown-tables-checklists-paste-guide-2026-en">
+  <meta property="og:site_name" content="md2rich Blog">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Markdown Tables & Checklists: What Survives the Paste",
+        "description": "Markdown tables and task lists are GitHub extensions, not core Markdown. What survives pasting into LinkedIn, X Articles, and Medium — and the fixes.",
+        "author": {"@type": "Person", "name": "Jason Mai", "url": "https://about.me/jasonxmai"},
+        "publisher": {"@type": "Organization", "name": "md2rich", "url": "https://md2rich.com"},
+        "datePublished": "2026-12-16",
+        "dateModified": "2026-12-16",
+        "inLanguage": "en-US",
+        "url": "https://md2rich.com/blog/markdown-tables-checklists-paste-guide-2026-en"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://md2rich.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://md2rich.com/blog/"},
+          {"@type": "ListItem", "position": 3, "name": "Markdown Tables & Checklists", "item": "https://md2rich.com/blog/markdown-tables-checklists-paste-guide-2026-en"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Are tables part of standard Markdown?", "acceptedAnswer": {"@type": "Answer", "text": "No. Tables and task lists are GitHub Flavored Markdown extensions, not part of the CommonMark core. That is why they render on GitHub and in many editors, but fall apart in tools that only know core Markdown or no Markdown at all."}},
+          {"@type": "Question", "name": "Why does my table break when I paste it into Medium?", "acceptedAnswer": {"@type": "Answer", "text": "Medium's editor has no table format, so pasted table cells scatter into plain lines. Convert each row into a bold-label list before pasting, or use an image for a data-heavy table. md2rich does the list conversion automatically."}},
+          {"@type": "Question", "name": "Can I post a checklist on LinkedIn?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but not as Markdown. LinkedIn's post composer shows - [ ] literally and has no native bold or italic. Convert first, or write the checklist as plain lines with a check mark character for done items."}},
+          {"@type": "Question", "name": "What is the safest format for comparison data?", "acceptedAnswer": {"@type": "Answer", "text": "A bold-label list: one item per row, the row name in bold, then the values. It survives LinkedIn, X Articles, and Medium, stays readable on a phone, and keeps your Markdown source unchanged for GitHub or your own site."}},
+          {"@type": "Question", "name": "Does md2rich upload my draft when converting?", "acceptedAnswer": {"@type": "Answer", "text": "No. md2rich converts entirely in your browser. Your Markdown never leaves your device: no upload, no account, no server copy, which matters when the draft is an unreleased pricing table or an internal checklist."}}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <header class="border-b border-gray-200 bg-white">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="/" class="font-bold text-lg text-indigo-600">md2rich</a>
+      <nav class="flex items-center gap-4 text-sm">
+        <a href="/" class="text-gray-600 hover:text-indigo-600">Editor</a>
+        <a href="/about" class="text-gray-600 hover:text-indigo-600">About</a>
+        <a href="/blog/" class="text-gray-600 hover:text-indigo-600">Blog</a>
+      </nav>
+    </div>
+  </header>
+  <main class="max-w-3xl mx-auto px-4 py-10">
+    <article class="bg-white border border-gray-200 rounded-lg p-6 sm:p-8 prose">
+      <p class="text-sm text-gray-500">December 16, 2026 · 6 min read</p>
+      <h1>Markdown Tables &amp; Checklists: What Survives the Paste</h1>
+
+      <h2>1. The beginner trap: tables are not core Markdown</h2>
+      <p>You write a tidy comparison table in your editor, it previews beautifully, and then you paste it into LinkedIn or Medium and it explodes into pipes and dashes. Nothing is wrong with your syntax. The problem is that tables and checklists were never part of core Markdown.</p>
+      <p>Core Markdown — the CommonMark specification — covers headings, paragraphs, lists, emphasis, links, images, code, and blockquotes. Tables, task lists (<code>- [ ]</code> and <code>- [x]</code>), strikethrough, and extended autolinks are GitHub Flavored Markdown (GFM) extensions: five additions GitHub layered on top. Any tool that speaks GFM renders them. Any tool that speaks only core Markdown, or no Markdown at all, shows you the raw characters.</p>
+      <p>That one fact explains almost every paste failure beginners hit. LinkedIn's post composer renders no Markdown at all. Medium's editor is a rich-text editor with no table format. X Articles accept long-form rich text, but a pasted grid still depends on what the clipboard carries. So the fix is never "write better Markdown" — it is "convert to what the destination understands, before you paste."</p>
+
+      <svg viewBox="0 0 640 200" role="img" aria-label="Diagram: core Markdown features survive everywhere, while GitHub extensions like tables and checklists need conversion before pasting" style="width:100%;height:auto;margin:1.5rem 0;">
+        <rect x="10" y="30" width="290" height="140" rx="10" fill="#eef2ff" stroke="#6366f1"/>
+        <text x="30" y="60" font-size="16" font-weight="bold" fill="#3730a3">Core Markdown (CommonMark)</text>
+        <text x="30" y="90" font-size="14" fill="#374151">Headings · lists · bold · links</text>
+        <text x="30" y="115" font-size="14" fill="#374151">Quotes · code · images</text>
+        <text x="30" y="145" font-size="14" fill="#059669">Survives conversion everywhere</text>
+        <rect x="340" y="30" width="290" height="140" rx="10" fill="#fff7ed" stroke="#f59e0b"/>
+        <text x="360" y="60" font-size="16" font-weight="bold" fill="#92400e">GFM extensions</text>
+        <text x="360" y="90" font-size="14" fill="#374151">Tables · task lists · ~~strike~~</text>
+        <text x="360" y="115" font-size="14" fill="#374151">Bare-URL autolinks</text>
+        <text x="360" y="145" font-size="14" fill="#b45309">Convert before you paste</text>
+      </svg>
+
+      <h2>2. Example 1: a table, and the list it wants to become</h2>
+      <p>Here is a small pricing comparison, the kind of table that ends up in launch posts:</p>
+      <pre><code>| Plan | Price | Seats |
+| --- | --- | --- |
+| Starter | $9/mo | 3 |
+| Team | $29/mo | 15 |
+| Scale | $79/mo | Unlimited |</code></pre>
+      <p>On GitHub or in a GFM-aware editor, that is a clean grid. Pasted raw into a LinkedIn post, readers see the pipes. Pasted as rich HTML into Medium, the cells scatter into loose lines, because Medium's editor simply has no table to put them in. The portable version of the same data is a bold-label list — one item per row, row name first:</p>
+      <pre><code>- **Starter — $9/mo:** 3 seats
+- **Team — $29/mo:** 15 seats
+- **Scale — $79/mo:** unlimited seats</code></pre>
+      <p>That list survives every destination in this article, reads well on a phone, and loses nothing: three rows, three prices, three seat counts. Keep the table in your Markdown source for GitHub and your own site; publish the list where grids do not exist. One source, two shapes — that is the whole trick.</p>
+
+      <h2>3. Example 2: a checklist that stays a checklist</h2>
+      <p>Task lists have the same split personality. In Markdown:</p>
+      <pre><code>## Launch checklist
+
+- [x] Write the announcement post
+- [x] Record the 60-second demo
+- [ ] Email the waitlist
+- [ ] Post to LinkedIn and X</code></pre>
+      <p>In a GFM renderer you get real checkboxes. In LinkedIn's composer — plain text, no native bold or italic, 3,000 characters maximum — readers get literal <code>- [x]</code> characters, which looks like a bug in your post. The converted version keeps the meaning with characters every platform already understands:</p>
+      <pre><code>Launch checklist
+
+✓ Write the announcement post
+✓ Record the 60-second demo
+○ Email the waitlist
+○ Post to LinkedIn and X</code></pre>
+      <p>Done versus not-done survives, the lines stay scannable, and nothing depends on a checkbox widget the destination does not have. If you keep a machine-readable copy of the queue, keep it on one line so it pastes cleanly anywhere:</p>
+      <pre><code>{ "checklist": "launch", "done": 2, "open": 2, "tool": "https://md2rich.com/" }</code></pre>
+
+      <svg viewBox="0 0 640 190" role="img" aria-label="Flow diagram: Markdown table and checklist go through md2rich in the browser and come out as a bold-label list and check-mark lines for LinkedIn, X Articles, and Medium" style="width:100%;height:auto;margin:1.5rem 0;">
+        <rect x="10" y="55" width="170" height="80" rx="10" fill="#eef2ff" stroke="#6366f1"/>
+        <text x="30" y="90" font-size="15" font-weight="bold" fill="#3730a3">Your Markdown</text>
+        <text x="30" y="115" font-size="13" fill="#374151">table + checklist</text>
+        <rect x="235" y="55" width="170" height="80" rx="10" fill="#ecfdf5" stroke="#059669"/>
+        <text x="255" y="90" font-size="15" font-weight="bold" fill="#065f46">md2rich</text>
+        <text x="255" y="115" font-size="13" fill="#374151">in-browser, 0 upload</text>
+        <rect x="460" y="55" width="170" height="80" rx="10" fill="#fff7ed" stroke="#f59e0b"/>
+        <text x="480" y="90" font-size="15" font-weight="bold" fill="#92400e">Rich text out</text>
+        <text x="480" y="115" font-size="13" fill="#374151">list + ✓ / ○ lines</text>
+        <text x="188" y="100" font-size="20" fill="#6b7280">→</text>
+        <text x="413" y="100" font-size="20" fill="#6b7280">→</text>
+        <text x="235" y="165" font-size="13" fill="#6b7280">Paste into LinkedIn · X Articles · Medium</text>
+      </svg>
+
+      <h2>4. The publish steps, destination by destination</h2>
+      <p><strong>Step 1 — keep the GFM source.</strong> Write tables and task lists in your Markdown file as usual. That file is your source of truth for GitHub, your docs, and your own site, where GFM renders properly.</p>
+      <p><strong>Step 2 — convert before pasting.</strong> Open <a href="https://md2rich.com/">md2rich</a>, paste the Markdown, and copy the rich-text result. The conversion runs entirely in your browser — your draft, pricing table and all, never uploads anywhere. That privacy point is not decoration: an unreleased price grid is exactly the kind of text you do not want sitting on a converter's server.</p>
+      <p><strong>Step 3 — flatten grids for LinkedIn and Medium.</strong> For a LinkedIn feed post, use the bold-label list shape from Example 1; the composer is plain text, so structure has to come from line breaks and labels, not grids. For Medium, the same list is the native shape — its editor has no tables, and md2rich's Medium conversion turns table rows into bold-label lists automatically. Save screenshots of tables for the rare data-heavy case, and remember a screenshot is invisible to search and screen readers.</p>
+      <p><strong>Step 4 — checklists become ✓ / ○ lines.</strong> For X Articles and LinkedIn articles, where a real rich-text editor exists, a converted list pastes cleanly; for feed posts, the check-mark lines from Example 2 carry the same information with zero widgets. Either way, preview once before publishing — thirty seconds of preview beats editing a post full of pipes.</p>
+
+      <h2>5. FAQ</h2>
+      <p><strong>Are tables part of standard Markdown?</strong><br>No. Tables and task lists are GitHub Flavored Markdown extensions, not part of the CommonMark core. That is why they render on GitHub and in many editors, but fall apart in tools that only know core Markdown or no Markdown at all.</p>
+      <p><strong>Why does my table break when I paste it into Medium?</strong><br>Medium's editor has no table format, so pasted table cells scatter into plain lines. Convert each row into a bold-label list before pasting, or use an image for a data-heavy table. md2rich does the list conversion automatically.</p>
+      <p><strong>Can I post a checklist on LinkedIn?</strong><br>Yes, but not as Markdown. LinkedIn's post composer shows <code>- [ ]</code> literally and has no native bold or italic. Convert first, or write the checklist as plain lines with a check mark character for done items.</p>
+      <p><strong>What is the safest format for comparison data?</strong><br>A bold-label list: one item per row, the row name in bold, then the values. It survives LinkedIn, X Articles, and Medium, stays readable on a phone, and keeps your Markdown source unchanged for GitHub or your own site.</p>
+      <p><strong>Does md2rich upload my draft when converting?</strong><br>No. md2rich converts entirely in your browser. Your Markdown never leaves your device: no upload, no account, no server copy, which matters when the draft is an unreleased pricing table or an internal checklist.</p>
+
+      <h2>6. Conclusion</h2>
+      <p>Tables and checklists are not broken Markdown; they are GitHub extensions traveling to platforms that never adopted them. Once you know which half of your syntax is core and which half is GFM, the paste failures stop being mysterious: keep the grid in your source, publish the list, and let check marks do the checkbox's job.</p>
+      <p>Next time a table explodes on paste, do not retype it by hand. <a href="https://md2rich.com/">Try md2rich</a> — paste your Markdown, copy the rich text, and post it to LinkedIn, X, or Medium, with the conversion happening entirely in your browser.</p>
+      <p class="text-sm text-gray-500">Sources: <a href="https://formatarc.com/en/blog/commonmark-vs-gfm/">FormatArc, "CommonMark vs GitHub Flavored Markdown"</a> and <a href="https://mdconverthub.com/github-flavored-markdown">MDConvertHub, "GitHub Flavored Markdown"</a> (tables and task lists as GFM extensions); <a href="https://useartemis.co/blog/linkedin-post-formatting">UseArtemis, "LinkedIn Post Formatting"</a> (composer behavior, 3,000-character limit); <a href="https://www.publishhelper.com/en/tools/for/medium">Publish Helper, "Clean HTML for Medium"</a> and <a href="https://md2rich.com/blog/markdown-to-medium-2026-en">md2rich, "Markdown to Medium: 2026 Publishing Guide"</a> (Medium has no table format; table-to-list conversion).</p>
+    </article>
+  </main>
+
+  <footer class="border-t border-gray-200 bg-gray-50 mt-16">
+    <div class="max-w-4xl mx-auto px-4 py-6 text-sm text-gray-600 flex flex-wrap gap-4 justify-between">
+      <div>© 2026 md2rich · <a href="/" class="hover:text-indigo-600">Editor</a> · <a href="/about" class="hover:text-indigo-600">About</a> · <a href="/blog/" class="hover:text-indigo-600">Blog</a> · <a href="/privacy" class="hover:text-indigo-600">Privacy</a></div>
+      <div>Markdown → rich text, client-side.</div>
+    </div>
+  </footer>
+</body>
+</html>
