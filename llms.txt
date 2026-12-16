@@ -2,6 +2,8 @@
 
 > Markdown to rich text converter for X Articles, LinkedIn, Medium, and any rich-text platform.
 > 100% client-side, zero upload, free, no signup.
+>
+> Full page index with summaries: https://md2rich.com/llms-full.txt
 
 ## What it is
 md2rich is a single-page web app that:
