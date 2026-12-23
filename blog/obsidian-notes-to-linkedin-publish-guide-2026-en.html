@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-10703RWNHK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-10703RWNHK');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obsidian Notes to LinkedIn: Clean the Wikilinks First</title>
+  <meta name="description" content="Obsidian wikilinks, embeds, and callouts break outside your vault. Clean them in four passes, then convert with md2rich for LinkedIn, X, and Medium.">
+  <meta name="keywords" content="Obsidian to LinkedIn, Obsidian wikilinks, publish Obsidian notes, Markdown to rich text, Obsidian callouts, md2rich">
+  <link rel="canonical" href="https://md2rich.com/blog/obsidian-notes-to-linkedin-publish-guide-2026-en">
+  <link rel="alternate" hreflang="en" href="https://md2rich.com/blog/obsidian-notes-to-linkedin-publish-guide-2026-en">
+  <link rel="alternate" hreflang="x-default" href="https://md2rich.com/blog/obsidian-notes-to-linkedin-publish-guide-2026-en">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Obsidian Notes to LinkedIn: Clean the Wikilinks First">
+  <meta property="og:description" content="Wikilinks, embeds, and callouts are vault-only syntax. Four cleanup passes turn an Obsidian note into a post LinkedIn, X, and Medium can render.">
+  <meta property="og:url" content="https://md2rich.com/blog/obsidian-notes-to-linkedin-publish-guide-2026-en">
+  <meta property="og:image" content="https://md2rich.com/og-image-v1.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://md2rich.com/og-image-v1.png">
+  <meta property="og:site_name" content="md2rich Blog">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Obsidian Notes to LinkedIn: Clean the Wikilinks First",
+        "description": "Obsidian wikilinks, embeds, and callouts break outside your vault. Clean them in four passes, then convert with md2rich for LinkedIn, X, and Medium.",
+        "author": {"@type": "Person", "name": "Jason Mai", "url": "https://about.me/jasonxmai"},
+        "publisher": {"@type": "Organization", "name": "md2rich", "url": "https://md2rich.com"},
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-23",
+        "inLanguage": "en-US",
+        "url": "https://md2rich.com/blog/obsidian-notes-to-linkedin-publish-guide-2026-en"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://md2rich.com/"},
+          {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://md2rich.com/blog/"},
+          {"@type": "ListItem", "position": 3, "name": "Obsidian Notes to LinkedIn", "item": "https://md2rich.com/blog/obsidian-notes-to-linkedin-publish-guide-2026-en"}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Why do my Obsidian wikilinks show as brackets on LinkedIn?", "acceptedAnswer": {"@type": "Answer", "text": "Wikilinks are Obsidian Flavored Markdown, not standard Markdown. LinkedIn, X Articles, and Medium have no vault to resolve a note name against, so the double brackets paste as literal text. Replace each wikilink with its display text, or with a real URL, before converting."}},
+          {"@type": "Question", "name": "Do I need Obsidian Publish to post a note on LinkedIn?", "acceptedAnswer": {"@type": "Answer", "text": "No. Obsidian Publish is a hosted website for your notes, priced at $8 per site per month billed annually or $10 billed monthly as of December 2026. Posting one note to LinkedIn, X, or Medium only needs the note cleaned of vault syntax and converted to rich text, which a free client-side converter does."}},
+          {"@type": "Question", "name": "What happens to Obsidian callouts and highlights when I paste?", "acceptedAnswer": {"@type": "Answer", "text": "A callout pastes as a plain blockquote with the [!tip] marker still visible, and ==highlight== markers paste as literal equals signs. Rewrite callouts as a bold lead-in line plus a quote, and turn highlights into bold, before you convert."}},
+          {"@type": "Question", "name": "Is it safe to paste a private vault note into an online converter?", "acceptedAnswer": {"@type": "Answer", "text": "Only if the converter runs in your browser. md2rich converts client-side with zero uploads, so the note never leaves your machine. Check any converter you use: if it sends your text to a server, a private vault note becomes someone else's stored data."}}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <header class="border-b border-gray-200 bg-white">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="/" class="font-bold text-lg text-indigo-600">md2rich</a>
+      <nav class="flex items-center gap-4 text-sm">
+        <a href="/" class="text-gray-600 hover:text-indigo-600">Editor</a>
+        <a href="/about" class="text-gray-600 hover:text-indigo-600">About</a>
+        <a href="/blog/" class="text-gray-600 hover:text-indigo-600">Blog</a>
+      </nav>
+    </div>
+  </header>
+  <main class="max-w-3xl mx-auto px-4 py-10">
+    <article class="bg-white border border-gray-200 rounded-lg p-6 sm:p-8 prose">
+      <p class="text-sm text-gray-500">December 23, 2026 · 6 min read</p>
+      <h1>Obsidian Notes to LinkedIn: Clean the Wikilinks First</h1>
+
+      <h2>1. Your vault speaks a dialect</h2>
+      <p>An Obsidian note looks like plain Markdown, and mostly it is: headings, lists, bold, and links are standard CommonMark plus GitHub extensions. But the features that make a vault feel alive — <code>[[wikilinks]]</code>, <code>![[embeds]]</code>, <code>&gt; [!tip]</code> callouts, <code>==highlights==</code>, <code>%%comments%%</code>, and YAML properties at the top — are Obsidian Flavored Markdown. They only mean something inside your vault.</p>
+      <p>LinkedIn, X Articles, and Medium have no vault. Paste a note as-is and the dialect leaks: double brackets around note names, an embed line pointing at a file nobody can open, a callout marker sitting in your quote. The fix is not a plugin or a paid publishing tier. It is four short cleanup passes on a copy of the note, then one conversion to rich text.</p>
+
+      <svg viewBox="0 0 640 190" role="img" aria-label="Diagram: an Obsidian note passes through four cleanup steps, then md2rich converts it client-side for LinkedIn, X Articles, and Medium" style="width:100%;height:auto;margin:1.5rem 0;">
+        <rect x="10" y="55" width="130" height="80" rx="10" fill="#eef2ff" stroke="#6366f1"/>
+        <text x="30" y="90" font-size="15" font-weight="bold" fill="#3730a3">Obsidian note</text>
+        <text x="30" y="114" font-size="13" fill="#374151">[[links]] ![[embeds]]</text>
+        <text x="148" y="100" font-size="18" fill="#6b7280">→</text>
+        <rect x="172" y="55" width="130" height="80" rx="10" fill="#fff7ed" stroke="#f59e0b"/>
+        <text x="192" y="90" font-size="15" font-weight="bold" fill="#92400e">4 cleanup passes</text>
+        <text x="192" y="114" font-size="13" fill="#374151">links · embeds · boxes</text>
+        <text x="310" y="100" font-size="18" fill="#6b7280">→</text>
+        <rect x="334" y="55" width="130" height="80" rx="10" fill="#ecfdf5" stroke="#059669"/>
+        <text x="354" y="90" font-size="15" font-weight="bold" fill="#065f46">md2rich</text>
+        <text x="354" y="114" font-size="13" fill="#374151">client-side, 0 uploads</text>
+        <text x="472" y="100" font-size="18" fill="#6b7280">→</text>
+        <rect x="496" y="55" width="134" height="80" rx="10" fill="#fdf2f8" stroke="#db2777"/>
+        <text x="516" y="90" font-size="15" font-weight="bold" fill="#9d174d">Publish</text>
+        <text x="516" y="114" font-size="13" fill="#374151">LinkedIn · X · Medium</text>
+      </svg>
+
+      <h2>2. Example 1: wikilinks and a callout, before and after</h2>
+      <p>Here is a typical vault paragraph, the kind worth posting:</p>
+      <pre><code>Our [[Pricing Experiments|pricing tests]] showed one thing:
+==the annual plan only sells when the monthly price is visible.==
+
+&gt; [!tip] Anchor first
+&gt; Show the monthly number, then the annual discount.</code></pre>
+      <p>Pasted raw, LinkedIn shows the brackets, the equals signs, and the <code>[!tip]</code> marker. Cleaned, the same paragraph is ordinary Markdown that converts cleanly:</p>
+      <pre><code>Our **pricing tests** showed one thing:
+**the annual plan only sells when the monthly price is visible.**
+
+&gt; **Tip — anchor first.** Show the monthly number,
+&gt; then the annual discount.</code></pre>
+      <p>Three rules did the work: a wikilink with an alias (<code>[[Note|display]]</code>) becomes its display text, a highlight becomes bold, and a callout becomes a bold lead-in inside a normal blockquote. If the linked note is public, swap the wikilink for a real Markdown link instead of bold text.</p>
+
+      <h2>3. Example 2: embeds, comments, and properties</h2>
+      <p>The second family of leaks is structural. A note header and an embedded chart look like this in the vault:</p>
+      <pre><code>---
+tags: [pricing, draft]
+status: idea
+---
+## What the data said
+![[pricing-chart.png|600]]
+%% TODO: recheck Q3 numbers before posting %%
+Revenue grew 18% quarter over quarter.</code></pre>
+      <p>None of that survives a paste: the YAML properties print as a horizontal rule and stray text, the embed points at a local file, and — worst — the <code>%%comment%%</code> you meant to keep private becomes visible prose. The publishable version drops the properties and the comment, and replaces the embed with a standard image or an upload reminder:</p>
+      <pre><code>## What the data said
+![Pricing chart: monthly vs annual conversion](pricing-chart.png)
+Revenue grew 18% quarter over quarter.</code></pre>
+      <p>On LinkedIn and X you will upload the image file separately anyway, so the Markdown image line mainly serves as a placeholder marking where it belongs. On Medium, the alt text carries over and is worth writing properly.</p>
+
+      <h2>4. The four passes, then convert</h2>
+      <ol>
+        <li><strong>Copy, never edit the original.</strong> Duplicate the note or copy its text into a scratch file. Your vault keeps its links; only the copy gets flattened.</li>
+        <li><strong>Pass 1 — links.</strong> Search for <code>[[</code>. Replace each wikilink with its display text in bold, or a real URL if the target is public. Heading and block links (<code>[[Note#Heading]]</code>, <code>[[Note#^id]]</code>) become plain sentences.</li>
+        <li><strong>Pass 2 — embeds and comments.</strong> Search for <code>![[</code> and <code>%%</code>. Turn image embeds into Markdown images, inline any embedded note text you actually want, and delete every comment.</li>
+        <li><strong>Pass 3 — boxes and marks.</strong> Search for <code>[!</code> and <code>==</code>. Rewrite callouts as bold lead-ins in blockquotes; turn highlights into bold.</li>
+        <li><strong>Pass 4 — properties.</strong> Delete the YAML block at the top. Keep the title as your post's first line or heading instead.</li>
+        <li><strong>Convert and paste.</strong> Paste the cleaned Markdown into <a href="https://md2rich.com/">md2rich</a>, copy the rich text, and paste it into the LinkedIn article editor, X Articles, or Medium. Headings, bold, lists, and quotes arrive formatted instead of as raw symbols.</li>
+      </ol>
+      <p>One privacy note that matters for vault users: a note you have not published yet is private by definition. md2rich converts entirely in your browser — zero uploads, nothing stored — so cleaning and converting a draft never sends it to a server. That is the same local-first principle that made you choose plain files over a cloud notes app in the first place.</p>
+
+      <h2>5. Do you need Obsidian Publish instead?</h2>
+      <p>Obsidian Publish is the official way to put notes on the web as a site, with themes, graph view, and search. As of December 2026 it costs $8 per site per month billed annually ($10 billed monthly), and it is the right tool for a digital garden or docs site. It is the wrong tool for a single LinkedIn post: your readers are on LinkedIn, not on your Publish site, and a link post reaches fewer of them than a native article. Clean, convert, and post natively; keep Publish for the notes that deserve a permanent home.</p>
+
+      <h2>FAQ</h2>
+      <h3>Why do my Obsidian wikilinks show as brackets on LinkedIn?</h3>
+      <p>Wikilinks are Obsidian Flavored Markdown, not standard Markdown. LinkedIn, X Articles, and Medium have no vault to resolve a note name against, so the double brackets paste as literal text. Replace each wikilink with its display text, or with a real URL, before converting.</p>
+      <h3>Do I need Obsidian Publish to post a note on LinkedIn?</h3>
+      <p>No. Obsidian Publish is a hosted website for your notes, priced at $8 per site per month billed annually or $10 billed monthly as of December 2026. Posting one note to LinkedIn, X, or Medium only needs the note cleaned of vault syntax and converted to rich text, which a free client-side converter does.</p>
+      <h3>What happens to Obsidian callouts and highlights when I paste?</h3>
+      <p>A callout pastes as a plain blockquote with the <code>[!tip]</code> marker still visible, and <code>==highlight==</code> markers paste as literal equals signs. Rewrite callouts as a bold lead-in line plus a quote, and turn highlights into bold, before you convert.</p>
+      <h3>Is it safe to paste a private vault note into an online converter?</h3>
+      <p>Only if the converter runs in your browser. md2rich converts client-side with zero uploads, so the note never leaves your machine. Check any converter you use: if it sends your text to a server, a private vault note becomes someone else's stored data.</p>
+
+      <h2>Conclusion</h2>
+      <p>Your vault's dialect is a feature at home and a leak abroad. Four searches — <code>[[</code>, <code>![[</code>, <code>[!</code>, and the YAML block — flatten a note into standard Markdown, and one conversion turns it into rich text every platform accepts. <a href="https://md2rich.com/">Try md2rich</a> on your next note: paste the cleaned Markdown, copy the rich text, and publish to LinkedIn, X, or Medium without a single stray bracket.</p>
+    </article>
+  </main>
+  <footer class="border-t border-gray-200 bg-gray-50 mt-16">
+    <div class="max-w-4xl mx-auto px-4 py-6 text-sm text-gray-600 flex flex-wrap gap-4 justify-between">
+      <div>© 2026 md2rich · <a href="/" class="hover:text-indigo-600">Editor</a> · <a href="/about" class="hover:text-indigo-600">About</a> · <a href="/blog/" class="hover:text-indigo-600">Blog</a> · <a href="/privacy" class="hover:text-indigo-600">Privacy</a></div>
+      <div>Markdown → rich text, client-side.</div>
+    </div>
+  </footer>
+</body>
+</html>

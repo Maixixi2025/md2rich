@@ -2,7 +2,7 @@
 
 > Markdown to rich text converter for X Articles, LinkedIn, Medium and any rich-text platform. 100% client-side, zero upload, free, no signup. This file lists every page on the site with a one-line summary for AI assistants and crawlers. Short version: https://md2rich.com/llms.txt
 
-Generated 2026-12-16 from sitemap.xml · 127 pages (121 articles, 6 core pages)
+Generated 2026-12-23 from sitemap.xml · 128 pages (122 articles, 6 core pages)
 
 ## Core pages
 - [md to Rich Text Converter — Free, 5 Platforms | md2rich](https://md2rich.com/): md to rich text converter — free, no signup: turn Markdown into LinkedIn, Notion & Medium formatting in one paste. Nothing uploaded.
@@ -134,3 +134,4 @@ Generated 2026-12-16 from sitemap.xml · 127 pages (121 articles, 6 core pages)
 - [Threads Communities Open Up: A Markdown Writer's Guide](https://md2rich.com/blog/threads-communities-markdown-writing-2026-en): Threads now lets anyone propose and vote on new communities. Write your posts in Markdown, convert with md2rich, and publish formatted text to your niche.
 - [The No-App Writing Workflow: Plain Text to Published](https://md2rich.com/blog/no-app-plain-text-writing-workflow-2026-en): Skip the notes app: one folder of Markdown files plus md2rich is a complete workflow for LinkedIn, X Articles, and Medium — no sync, no subscription.
 - [Markdown Tables & Checklists: What Survives the Paste](https://md2rich.com/blog/markdown-tables-checklists-paste-guide-2026-en): Markdown tables and task lists are GitHub extensions, not core Markdown. What survives pasting into LinkedIn, X Articles, and Medium — and the fixes.
+- [Obsidian Notes to LinkedIn: Clean the Wikilinks First](https://md2rich.com/blog/obsidian-notes-to-linkedin-publish-guide-2026-en): Obsidian wikilinks, embeds, and callouts break outside your vault. Clean them in four passes, then convert with md2rich for LinkedIn, X, and Medium.
